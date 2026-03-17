@@ -1,0 +1,14 @@
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\bin\Debug\net10.0\Bibliotec.exe
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\bin\Debug\net10.0\Bibliotec.deps.json
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\bin\Debug\net10.0\Bibliotec.runtimeconfig.json
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\bin\Debug\net10.0\Bibliotec.dll
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\bin\Debug\net10.0\Bibliotec.pdb
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.AssemblyInfoInputs.cache
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.AssemblyInfo.cs
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.csproj.CoreCompileInputs.cache
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.dll
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\refint\Bibliotec.dll
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.pdb
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\Bibliotec.genruntimeconfig.cache
+C:\Users\59669967848\Desktop\Bibliotec\Bibliotec\obj\Debug\net10.0\ref\Bibliotec.dll
